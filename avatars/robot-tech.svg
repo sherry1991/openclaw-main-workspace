@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#0a0a0f"/>
+  
+  <!-- Outer glow ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#00d4ff" stroke-width="2" opacity="0.3"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Robot head shape -->
+  <rect x="60" y="50" width="80" height="90" rx="15" fill="#1a1a2e" stroke="#00d4ff" stroke-width="2"/>
+  
+  <!-- Antenna -->
+  <line x1="100" y1="50" x2="100" y2="25" stroke="#00d4ff" stroke-width="2"/>
+  <circle cx="100" cy="20" r="5" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Eyes container -->
+  <rect x="70" y="75" width="60" height="30" rx="5" fill="#0a0a0f"/>
+  
+  <!-- Left eye -->
+  <rect x="78" y="82" width="20" height="16" rx="3" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Right eye -->
+  <rect x="102" y="82" width="20" height="16" rx="3" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Mouth/speaker -->
+  <rect x="80" y="115" width="40" height="8" rx="4" fill="#00d4ff" opacity="0.6"/>
+  <line x1="85" y1="119" x2="115" y2="119" stroke="#0a0a0f" stroke-width="1"/>
+  
+  <!-- Circuit lines left -->
+  <line x1="60" y1="100" x2="40" y2="100" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+  <line x1="40" y1="100" x2="40" y2="130" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+  <circle cx="40" cy="130" r="2" fill="#00d4ff" opacity="0.6"/>
+  
+  <!-- Circuit lines right -->
+  <line x1="140" y1="100" x2="160" y2="100" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+  <line x1="160" y1="100" x2="160" y2="70" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+  <circle cx="160" cy="70" r="2" fill="#00d4ff" opacity="0.6"/>
+  
+  <!-- Accent lines -->
+  <line x1="70" y1="140" x2="130" y2="140" stroke="#00d4ff" stroke-width="1" opacity="0.3"/>
+</svg>
